@@ -4,7 +4,8 @@
 
 ## Final notebook
 
-`notebooks/09_final_rq3_rq4.ipynb` produces every RQ3/RQ4 number in the report. Earlier notebooks are kept as the development record:
+`notebooks/09_final_rq3_rq4.ipynb` generates the primary RQ3/RQ4 results. The month-specific bootstrap intervals are computed
+separately from saved Test predictions. Earlier notebooks are kept as the development record:
 
 | Notebook | Role |
 | --- | --- |

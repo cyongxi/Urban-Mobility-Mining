@@ -16,7 +16,7 @@ network features for hourly demand forecasting.
 |---|---|---|---|
 | RQ1 | Mobility communities in weighted OD networks | 3 Louvain communities (modularity ≈ 0.22); two Manhattan cores and one outer-borough community; weekday and weekend partitions nearly identical (ARI 0.97) | `README_RQ1_RQ2.md` |
 | RQ2 | Recurring weekday-hour demand profiles | K = 3 shape clusters (silhouette 0.30): commuter, core activity, nightlife; weak overlap with RQ1 (ARI 0.33) | `README_RQ1_RQ2.md` |
-| RQ3 | Incremental value of historical network features | OD strength lowers Test MAE by 0.55% (95% CI [0.005, 0.036]); degree and HHI add nothing further; all LightGBM models roughly halve seasonal-naive MAE | `README_RQ3_RQ4.md` |
+| RQ3 | Incremental value of historical network features | OD strength lowers Test MAE by 0.55% (95% CI [0.005, 0.036]); degree and HHI show no consistent further improvement in the primary MAE metric; M3 achieves the lowest Test RMSE; all LightGBM models roughly halve seasonal-naive MAE | `README_RQ3_RQ4.md` |
 | RQ4 | Heterogeneity of gains | Gains concentrate in high-demand zones, Manhattan communities and the nightlife cluster | `README_RQ3_RQ4.md` |
 
 ## Repository Map
