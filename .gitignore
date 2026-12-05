@@ -38,3 +38,6 @@ results/eda/tables/daily_demand.csv
 
 # Model binaries
 *.joblib
+
+results/forecasting/robustness/preds/
+results/forecasting/robustness/smoke/

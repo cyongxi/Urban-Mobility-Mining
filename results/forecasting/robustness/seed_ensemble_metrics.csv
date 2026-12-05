@@ -1,0 +1,3 @@
+split,code,model,n_obs,MAE,RMSE,MAE_reduction_vs_prev,MAE_reduction_vs_prev_pct,MAE_reduction_vs_first,MAE_reduction_vs_first_pct,RMSE_reduction_vs_prev,RMSE_reduction_vs_prev_pct,RMSE_reduction_vs_first,RMSE_reduction_vs_first_pct
+Test (seed ensemble),m1,M1 Temporal,340585,3.545525311995666,10.108400699820109,,,0.0,0.0,,,0.0,0.0
+Test (seed ensemble),m2,M2 + OD Strength,340585,3.5325249698130334,10.085270323890786,0.013000342182632352,0.3666689993341174,0.013000342182632352,0.3666689993341174,0.02313037592932332,0.22882329872157672,0.02313037592932332,0.22882329872157672

@@ -1,0 +1,2 @@
+comparison,grouping,group,n_obs,n_days,observed_abs_MAE_reduction,ci_lower_2.5pct,ci_upper_97.5pct,fraction_positive,n_boot
+M1->M2,ALL,ALL,340585,55,0.013000342182632326,-0.0004538642928372529,0.0281811489716166,0.9685,2000
