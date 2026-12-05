@@ -1,0 +1,5 @@
+code,seed,tag,best_iteration,hit_round_cap,seconds
+m1,671,,8669,False,199.7
+m2,671,,11840,False,399.8
+m1h,671,,10043,False,321.8
+m2h,671,,10138,False,333.3

@@ -45,3 +45,7 @@ Required local inputs (not in Git): `data/processed/cleaned_trips/cleaned_2025-M
 `results/forecasting/final_rq3_rq4/`: metrics, bootstrap and subgroup CSVs, `figures/`, `experiment_manifest.json`, and `summary_for_report.md` with the key numbers generated from the run. Commit the CSV, PNG, JSON and MD files; prediction `.parquet` files are git-ignored.
 
 Shared evaluation code lives in `src/forecasting/evaluation.py` (tested by `tests/test_forecasting_evaluation.py`).
+
+## Robustness checks (holiday features, multi-seed training)
+
+`python -m src.forecasting.robustness` re-runs the M1′/M2′ comparison with leakage-free US-holiday features and under several bagging seeds, on the same canonical rows. See `README_ROBUSTNESS.md`.
